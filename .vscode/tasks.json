@@ -1,0 +1,27 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "build",
+      "type": "shell",
+      "command": "gradlew.bat build",
+      "group": "build",
+      "problemMatcher": ["$javac"],
+      "args": [],
+      "options": {
+        "cwd": "${workspaceFolder}"
+      }
+    },
+    {
+      "label": "run",
+      "type": "shell",
+      "command": "gradlew.bat bootRun",
+      "group": "test",
+      "problemMatcher": [],
+      "args": [],
+      "options": {
+        "cwd": "${workspaceFolder}"
+      }
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.chefcito.infrastructure.web.FavoriteControllerTest" tests="2" skipped="0" failures="0" errors="0" timestamp="2025-08-06T18:42:01" hostname="LITA" time="0.322">
+  <properties/>
+  <testcase name="testGetFavorites()" classname="com.chefcito.infrastructure.web.FavoriteControllerTest" time="0.258"/>
+  <testcase name="testSaveFavorite()" classname="com.chefcito.infrastructure.web.FavoriteControllerTest" time="0.062"/>
+  <system-out><![CDATA[13:41:58.986 [Test worker] INFO org.springframework.test.context.support.AnnotationConfigContextLoaderUtils -- Could not detect default configuration classes for test class [com.chefcito.infrastructure.web.FavoriteControllerTest]: FavoriteControllerTest does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+13:41:59.277 [Test worker] INFO org.springframework.boot.test.context.SpringBootTestContextBootstrapper -- Found @SpringBootConfiguration com.chefcito.ChefcitoApplication for test class com.chefcito.infrastructure.web.FavoriteControllerTest
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+ :: Spring Boot ::                (v3.2.5)
+
+2025-08-06T13:42:00.092-05:00  INFO 9496 --- [chefcito] [    Test worker] c.c.i.web.FavoriteControllerTest         : Starting FavoriteControllerTest using Java 21.0.8 with PID 9496 (started by angel in C:\Users\angel\dev\workspaces\chefcito)
+2025-08-06T13:42:00.094-05:00  INFO 9496 --- [chefcito] [    Test worker] c.c.i.web.FavoriteControllerTest         : No active profile set, falling back to 1 default profile: "default"
+2025-08-06T13:42:01.836-05:00  INFO 9496 --- [chefcito] [    Test worker] o.s.b.t.m.w.SpringBootMockServletContext : Initializing Spring TestDispatcherServlet ''
+2025-08-06T13:42:01.837-05:00  INFO 9496 --- [chefcito] [    Test worker] o.s.t.web.servlet.TestDispatcherServlet  : Initializing Servlet ''
+2025-08-06T13:42:01.842-05:00  INFO 9496 --- [chefcito] [    Test worker] o.s.t.web.servlet.TestDispatcherServlet  : Completed initialization in 2 ms
+2025-08-06T13:42:01.902-05:00  INFO 9496 --- [chefcito] [    Test worker] c.c.i.web.FavoriteControllerTest         : Started FavoriteControllerTest in 2.467 seconds (process running for 5.842)
+]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>
